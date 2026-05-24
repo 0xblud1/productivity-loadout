@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+
+      <h2>PRODUCTIVITY</h2>
+
+      <div class="card-grid">
+
+        <div class="shortcut-card">
+          <div class="shortcut-keys">WIN + V</div>
+          <h3>Clipboard History</h3>
+          <p>Access previously copied items instantly.</p>
+          <button onclick="addToLoadout('WIN + V','Open clipboard history and access multiple copied items.')">
+            ADD TO LOADOUT
+          </button>
+        </div>
+
+        <div class="shortcut-card">
+          <div class="shortcut-keys">WIN + SHIFT + S</div>
+          <h3>Snipping Tool</h3>
+          <p>Capture screenshots quickly.</p>
+          <button onclick="addToLoadout('WIN + SHIFT + S','Open the snipping tool for fast screenshots.')">
+            ADD TO LOADOUT
+          </button>
+        </div>
+
+      </div>
+
+    </section>
+
+    <section class="category-section">
+
+      <h2>COPILOT / AI</h2>
+
+      <div class="card-grid">
+
+        <div class="shortcut-card">
+          <div class="shortcut-keys">EMAIL SUMMARY</div>
+          <h3>Summarize Long Threads</h3>
+          <p>Extract key points from long email chains.</p>
+          <button onclick="addToLoadout('EMAIL SUMMARY','Use AI to summarize long email conversations.')">
+            ADD TO LOADOUT
+          </button>
+        </div>
+
+        <div class="shortcut-card">
+          <div class="shortcut-keys">ACTION ITEMS</div>
+          <h3>Meeting Extraction</h3>
+          <p>Pull responsibilities and deadlines from notes.</p>
+          <button onclick="addToLoadout('ACTION ITEMS','Use AI to extract tasks and responsibilities from meeting notes.')">
+            ADD TO LOADOUT
+          </button>
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <aside class="loadout-panel">
+
+    <h2>YOUR LOADOUT</h2>
+
+    <p id="loadout-count">0 ABILITIES EQUIPPED</p>
+
+    <div id="loadout-items"></div>
+
+    <button class="compile-btn" onclick="window.print()">
+      COMPILE LOADOUT
+    </button>
+
+  </aside>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
